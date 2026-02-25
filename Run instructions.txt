@@ -1,4 +1,4 @@
-Initially :open the application in IDE and modify the application.properties file to configure  MySQL database connection. I update the database URL, username, and password correctly.
+Initially :open the application in IDE and modify the application.properties file to configure  MySQL database connection. Then update the database URL, username, and password correctly.
 
 1 . First,  open MySQL Workbench and make sure  "weather_db" database is created and selected.
 
@@ -17,5 +17,6 @@ SHOW TABLES;
 SELECT COUNT(*) FROM weather;
 
 SELECT * FROM weather LIMIT 10;
+
 
 7 .This helps me confirm that the table is created and the data has been inserted properly.
