@@ -1,0 +1,5 @@
+I have  developed a backend application using Spring Boot to handle and analyze large-scale weather data. The application is designed to process raw data from a CSV file, transform it into a structured format, and store it in a MySQL database for easy access and management.
+
+The system follows a clean layered architecture, separating various process into Controller, Service, Repository, and Model layers to keep the code organized and maintainable. I implemented REST APIs that allow users to retrieve and analyze weather information based on specific dates, months, and yearly statistics.
+
+Tools I have use : Eclipse , spring-boot-initializr for setup, Postman and MySQL. 

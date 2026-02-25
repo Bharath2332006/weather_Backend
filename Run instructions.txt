@@ -1,0 +1,21 @@
+Initially :open the application in IDE and modify the application.properties file to configure  MySQL database connection. I update the database URL, username, and password correctly.
+
+1 . First,  open MySQL Workbench and make sure  "weather_db" database is created and selected.
+
+2 . Then  open the project in  IDE and run the WeatherApiApplication.java file to start the Spring Boot application. for cmd use : mvn spring-boot:run
+
+3 . Once the application starts successfully on localhost:8080, then open Postman.
+
+4 . In Postman, use the upload API (POST or PUT based on mapping) to upload the CSV file.
+
+5 . After the file is uploaded, the application processes the data and stores it into the MySQL database.
+
+6 . Then  go back to MySQL Workbench and run queries like:
+
+SHOW TABLES;
+
+SELECT COUNT(*) FROM weather;
+
+SELECT * FROM weather LIMIT 10;
+
+7 .This helps me confirm that the table is created and the data has been inserted properly.
